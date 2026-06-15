@@ -33,8 +33,44 @@
     </div>
   </section>
   <div class="outline-dashed outline-1"></div>
-  <div class="overflow-x-hidden">
-    <div class="py-12 animate-marquee whitespace-nowrap ">
+  <div class="overflow-x-hidden relative">
+    <div class="absolute left-0 top-0 h-full w-24 bg-gradient-to-r from-white dark:from-gray-900 to-transparent z-10">
+    </div>
+    <div class="absolute right-0 top-0 h-full w-24 bg-gradient-to-l from-white dark:from-gray-900 to-transparent z-10">
+    </div>
+
+    <div class="flex animate-marquee whitespace-nowrap py-12">
+      <span class="text-xl font-semibold font-mono mx-4">
+        PHP
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        LARAVEL
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        FILAMENT
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        LIVEWIRE
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        TAILWIND
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        DOCKER
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        CODEIGNITER
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        JAVASCRIPT
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        FIGMA
+      </span>
+      <span class="text-xl font-semibold font-mono mx-4">
+        LINUX
+      </span>
+
       <span class="text-xl font-semibold font-mono mx-4">
         PHP
       </span>
