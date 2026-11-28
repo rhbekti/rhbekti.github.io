@@ -2,6 +2,12 @@
 import { MapPinIcon, Terminal, Timer } from '@lucide/vue'
 import { Badge } from '@/components/ui/badge';
 import SubTitle from '../SubTitle.vue';
+
+const highlights = [
+  { icon: Terminal, label: 'Software Engineer' },
+  { icon: Timer, label: '3+ YRS EXP' },
+  { icon: MapPinIcon, label: 'Kebumen, Indonesia' },
+]
 </script>
 
 <template>
@@ -23,29 +29,23 @@ import SubTitle from '../SubTitle.vue';
             <h1 class="text-5xl text-center lg:text-start lg:text-7xl font-bold text-gray-800dark:text-slate-200">Hi,
               I'm Bekti</h1>
           </div>
-          <div
-            class="mb-10 flex justify-center lg:justify-start flex-wrap items-center gap-x-5 gap-y-2 border-foreground/5 pt-5">
-            <Badge variant="outline">
-              <Terminal />
-              Software Engineer
-            </Badge>
-            <span class="hidden h-3 w-px bg-foreground/10 sm:block"></span>
-            <Badge variant="outline">
-              <Timer />
-              3+ YRS EXP
-            </Badge>
-            <span class="hidden h-3 w-px bg-foreground/10 sm:block"></span>
-            <Badge variant="outline">
-              <MapPinIcon />
-              Kebumen, Indonesia
-            </Badge>
-          </div>
 
-          <p class="leading-7 [&:not(:first-child)]:mt-6">
-            Passionate full-stack developer specializing in craft and architecture with <br> Laravel, Filament, Python,
-            Odoo,
-            and
-            Vue.js. Dedicated to building reliable, high-<br>performance web systems and developer-centric internal
+          <ul class="mb-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 pt-5 lg:justify-start">
+            <template v-for="(item, index) in highlights" :key="item.label">
+              <li v-if="index > 0" aria-hidden="true" class="hidden h-3 w-px bg-foreground/10 sm:block" />
+              <li>
+                <Badge variant="outline">
+                  <component :is="item.icon" />
+                  {{ item.label }}
+                </Badge>
+              </li>
+            </template>
+          </ul>
+
+          <p class="mt-6 max-w-2xl text-pretty leading-7">
+            Passionate full-stack developer specializing in craft and architecture
+            with Laravel, Filament, Python, Odoo, and Vue.js. Dedicated to building
+            reliable, high-performance web systems and developer-centric internal
             tooling.
           </p>
         </div>

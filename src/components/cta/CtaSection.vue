@@ -19,7 +19,7 @@ import { Button } from '@/components/ui/button';
                     email or reach out on social channels.</p>
             </CardContent>
             <CardFooter>
-                <div class="flex flex-row gap-2">
+                <div class="flex flex-col items-center md:items-start md:flex-row gap-2 w-full">
                     <Button>
                         <Mail />
                         rhbekti.ac.id@gmail.com
