@@ -1,3 +1,9 @@
+<script setup lang="ts">
+import { MapPinIcon, Terminal, Timer } from '@lucide/vue'
+import { Badge } from '@/components/ui/badge';
+import SubTitle from '../SubTitle.vue';
+</script>
+
 <template>
   <section class="flex flex-row items-center">
     <div class="w-full">
@@ -19,88 +25,108 @@
           </div>
           <div
             class="mb-10 flex justify-center lg:justify-start flex-wrap items-center gap-x-5 gap-y-2 border-foreground/5 pt-5">
-            <span class="font-mono text-xs lg:text-sm tracking-wide text-foreground">
-              Web Developer
-            </span>
+            <Badge variant="outline">
+              <Terminal />
+              Software Engineer
+            </Badge>
             <span class="hidden h-3 w-px bg-foreground/10 sm:block"></span>
-            <span class="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">3+ yrs exp</span>
+            <Badge variant="outline">
+              <Timer />
+              3+ YRS EXP
+            </Badge>
             <span class="hidden h-3 w-px bg-foreground/10 sm:block"></span>
-            <span class="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">Kebumen, Central
-              Java</span>
+            <Badge variant="outline">
+              <MapPinIcon />
+              Kebumen, Indonesia
+            </Badge>
           </div>
+
+          <p class="leading-7 [&:not(:first-child)]:mt-6">
+            Passionate full-stack developer specializing in craft and architecture with <br> Laravel, Filament, Python,
+            Odoo,
+            and
+            Vue.js. Dedicated to building reliable, high-<br>performance web systems and developer-centric internal
+            tooling.
+          </p>
         </div>
       </div>
     </div>
   </section>
-  <div class="outline-dashed outline-1"></div>
-  <div class="overflow-x-hidden relative">
-    <div class="absolute left-0 top-0 h-full w-24 bg-gradient-to-r from-white dark:from-gray-900 to-transparent z-10">
+  <section>
+    <div class="mb-2">
+      <SubTitle title="Core Technologies & Tooling" />
     </div>
-    <div class="absolute right-0 top-0 h-full w-24 bg-gradient-to-l from-white dark:from-gray-900 to-transparent z-10">
-    </div>
+    <div class="outline-dashed outline-1"></div>
+    <div class="overflow-x-hidden relative">
+      <div class="absolute left-0 top-0 h-full w-24 bg-gradient-to-r from-white dark:from-gray-900 to-transparent z-10">
+      </div>
+      <div
+        class="absolute right-0 top-0 h-full w-24 bg-gradient-to-l from-white dark:from-gray-900 to-transparent z-10">
+      </div>
 
-    <div class="flex animate-marquee whitespace-nowrap py-12">
-      <span class="text-xl font-semibold font-mono mx-4">
-        PHP
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LARAVEL
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        FILAMENT
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LIVEWIRE
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        TAILWIND
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        DOCKER
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        CODEIGNITER
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        JAVASCRIPT
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        FIGMA
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LINUX
-      </span>
+      <div class="flex animate-marquee whitespace-nowrap py-12">
+        <span class="text-xl font-semibold font-mono mx-4">
+          PYTHON
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          LARAVEL
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FILAMENT
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          ODOO
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          TAILWIND
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          DOCKER
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FastAPI
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          JAVASCRIPT
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FIGMA
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          LINUX
+        </span>
 
-      <span class="text-xl font-semibold font-mono mx-4">
-        PHP
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LARAVEL
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        FILAMENT
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LIVEWIRE
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        TAILWIND
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        DOCKER
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        CODEIGNITER
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        JAVASCRIPT
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        FIGMA
-      </span>
-      <span class="text-xl font-semibold font-mono mx-4">
-        LINUX
-      </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          PHP
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          LARAVEL
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FILAMENT
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          ODOO
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          TAILWIND
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          DOCKER
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FastAPI
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          JAVASCRIPT
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          FIGMA
+        </span>
+        <span class="text-xl font-semibold font-mono mx-4">
+          LINUX
+        </span>
+      </div>
     </div>
-  </div>
+  </section>
 </template>

@@ -1,38 +1,45 @@
 <script setup lang="ts">
-import { Check, Circle, Dot } from 'lucide-vue-next'
+import { Check, Circle, Dot } from '@lucide/vue'
 import { Button } from '@/components/ui/button'
 import { Stepper, StepperDescription, StepperItem, StepperSeparator, StepperTitle, StepperTrigger } from '@/components/ui/stepper'
 
 const steps = [
   {
     step: 1,
-    title: 'Software Engineer (FULLTIME)',
-    company: 'PT LEMBIMBJAR NEUTRON YOGYAKARTA',
+    title: 'Odoo Engineer (FULLTIME)',
+    company: 'PT VORTEX BUANA EDUMEDIA',
     description:
-      'Dec 2024 - Present',
+      'Dec 2026 - Present',
   },
   {
     step: 2,
+    title: 'Software Engineer (FULLTIME)',
+    company: 'PT LEMBIMJAR NEUTRON YOGYAKARTA',
+    description:
+      'Dec 2024 - Nov 2026',
+  },
+  {
+    step: 3,
     title: 'Full Stack Developer (INTERN)',
     company: 'PT BARACIPTA ESA ENGINEERING',
     description: 'Feb 2024 - Jun 2024',
   },
   {
-    step: 3,
+    step: 4,
     title: 'Android Dev Program (SIB)',
     company: 'BANGKIT ACCADEMY',
     description:
       'Aug 2023 - Dec 2023',
   },
   {
-    step: 4,
+    step: 5,
     title: 'Full Stack Developer (INTERN)',
     company: 'PT WABI TEKNOLOGI INDONESIA',
     description:
       'Nov 2022 - Agu 2023',
   },
   {
-    step: 5,
+    step: 6,
     title: 'IT Program (FULLTIME)',
     company: 'PT SINTESA SINAR ASIA',
     description:
