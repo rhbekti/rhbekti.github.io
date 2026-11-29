@@ -1,1 +1,1 @@
-export { default as WorkList } from '@/components/work/WorkList.vue'
+export { default as WorkSection } from '@/components/work/WorkSection.vue'

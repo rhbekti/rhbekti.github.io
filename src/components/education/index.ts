@@ -1,1 +1,1 @@
-export { default as Education } from '@/components/education/EducationSection.vue'
+export { default as EducationSection } from '@/components/education/EducationSection.vue'

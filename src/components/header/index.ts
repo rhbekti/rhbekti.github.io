@@ -1,1 +1,1 @@
-export { default as Header } from '@/components/header/HeaderSection.vue'
+export { default as HeaderSection } from '@/components/header/HeaderSection.vue'

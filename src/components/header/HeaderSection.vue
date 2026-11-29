@@ -1,38 +1,31 @@
 <script setup lang="ts">
+import ModeToggle from '@/components/common/ModeToggle.vue'
 import {
   NavigationMenu,
+  NavigationMenuIndicator,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
-  NavigationMenuIndicator,
   NavigationMenuViewport,
 } from '@/components/ui/navigation-menu'
-import ModeToggle from '../ModeToggle.vue';
+import { navLinks } from '@/data/nav'
 </script>
 
 <template>
   <header class="fixed top-0 z-40 w-full">
     <div class="border-b backdrop-blur-xl">
       <nav class="mx-auto flex h-14 max-w-5xl items-center justify-between px-6">
-        <a class="font-mono text-sm font-semibold tracking-tight uppercase text-foreground transition-colors hover:text-primary"
-          href="/">RHBEKTI</a>
+        <a
+          class="font-mono text-sm font-semibold tracking-tight text-foreground uppercase transition-colors hover:text-primary"
+          href="#about"
+        >
+          RHBEKTI
+        </a>
         <div class="hidden md:block">
           <NavigationMenu>
             <NavigationMenuList>
-              <NavigationMenuItem>
-                <NavigationMenuLink href="/">About</NavigationMenuLink>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuLink href="/">Skills</NavigationMenuLink>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuLink href="/">Experience</NavigationMenuLink>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuLink href="/">Projects</NavigationMenuLink>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuLink href="/">Education</NavigationMenuLink>
+              <NavigationMenuItem v-for="link in navLinks" :key="link.label">
+                <NavigationMenuLink :href="link.href">{{ link.label }}</NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuIndicator />
             </NavigationMenuList>

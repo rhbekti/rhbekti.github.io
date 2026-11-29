@@ -1,1 +1,1 @@
-export { default as ProjectList } from '@/components/project/ProjectList.vue'
+export { default as ProjectSection } from '@/components/project/ProjectSection.vue'
