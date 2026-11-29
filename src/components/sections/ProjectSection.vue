@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import PageSection from '@/components/common/PageSection.vue'
-import ProjectItem from '@/components/project/ProjectItem.vue'
+import ProjectItem from '@/components/sections/ProjectItem.vue'
 import { projects } from '@/data/projects'
 </script>
 

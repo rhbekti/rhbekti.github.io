@@ -1,0 +1,6 @@
+export { default as AboutSection } from '@/components/sections/AboutSection.vue'
+export { default as SkillsSection } from '@/components/sections/SkillsSection.vue'
+export { default as WorkSection } from '@/components/sections/WorkSection.vue'
+export { default as ProjectSection } from '@/components/sections/ProjectSection.vue'
+export { default as EducationSection } from '@/components/sections/EducationSection.vue'
+export { default as CtaSection } from '@/components/sections/CtaSection.vue'

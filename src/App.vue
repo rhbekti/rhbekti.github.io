@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import { AboutSection } from '@/components/about'
-import { CtaSection } from '@/components/cta'
-import { EducationSection } from '@/components/education'
-import { FooterSection } from '@/components/footer'
-import { HeaderSection } from '@/components/header'
-import { ProjectSection } from '@/components/project'
-import { SkillsSection } from '@/components/skills'
-import { WorkSection } from '@/components/work'
+import FooterSection from '@/components/layout/FooterSection.vue'
+import HeaderSection from '@/components/layout/HeaderSection.vue'
+import {
+  AboutSection,
+  CtaSection,
+  EducationSection,
+  ProjectSection,
+  SkillsSection,
+  WorkSection,
+} from '@/components/sections'
 </script>
 
 <template>

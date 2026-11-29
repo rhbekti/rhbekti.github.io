@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import PageSection from '@/components/common/PageSection.vue'
-import EducationItem from '@/components/education/EducationItem.vue'
+import EducationItem from '@/components/sections/EducationItem.vue'
 import { education } from '@/data/education'
 </script>
 
